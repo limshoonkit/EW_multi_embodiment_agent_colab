@@ -3,6 +3,9 @@
 A demo by **Eastworld Robotics** of three robots with different bodies (a humanoid, a ground rover and a quadrotor drone) completing one delivery from end to end. The task runs from a 3D printer indoors to a person outdoors. All three run the **same perception and autonomy stack**: a vision-language model (VLM) plans the task, and LiDAR-inertial SLAM handles localization and mapping. Each embodiment uses their underlying controller for locomotion/ loco-manipulation / obstacle avoidance.
 
 ## Demo
+> [!NOTE]
+> This video is a curated demonstration of what the system can achieve autonomously in a prepared setting. It is not representative of performance in out-of-distribution or in-the-wild scenarios.
+
 
 [![Demo preview](assets/demo_preview.gif)](EW_DEMO.mp4)
 
